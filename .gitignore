@@ -1,0 +1,18 @@
+# Build output
+*.o
+*.a
+*.out
+wordmorph
+
+# Generated results
+*.path
+*.stat
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
